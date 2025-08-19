@@ -1,3 +1,10 @@
-# Serve the static site on Replit's assigned port
 entrypoint = "index.html"
 run = "python3 -m http.server $PORT"
+
+[[ports]]
+localPort = 8000
+externalPort = 80
+
+[deployment]
+deploymentTarget = "static"
+publicDir = "/"

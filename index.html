@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Waverider</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="hud">
+    <button id="mode" class="btn">Mode: Tilt</button>
+    <button id="motion" class="btn">Enable Motion</button>
+    <button id="start" class="btn primary">Start</button>
+    <button id="cal" class="btn">Calibrate</button>
+    <span id="speed" class="pill">0.0 m/s</span>
+  </div>
+
+  <!-- thumb joystick (shows in Thumb mode) -->
+  <div id="stickWrap"><div id="stick"></div></div>
+
+  <div id="stage"></div>
+
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
